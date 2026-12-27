@@ -15,6 +15,12 @@ The data is real and messy on purpose. Cleaning it was a large part of the work.
 - **A few companies dominate.** Mastercard has 83 postings (40.5%). The top 7 companies together have 138 (67.3%), so any "market" conclusion needs to be read with Mastercard in mind.
 - **Top hiring companies:** Mastercard (83), DBS Bank (15), Gramian Consulting (11), Weekday (10), MUFG Bank (8), MoneyLion (6), Fresh Prints (5).
 
+## Charts
+
+![Role mix](images/role_mix.png)
+
+![Top hiring companies](images/top_companies.png)
+
 ## Data problems found and how they were handled
 
 | Problem | What I found | What I did |
@@ -36,7 +42,7 @@ The data is real and messy on purpose. Cleaning it was a large part of the work.
 
 ## Tech stack
 
-Python (`requests`, `pandas`, `sqlite3`, `re`) · SQLite · SQL · Jupyter Notebook · Power BI (planned)
+Python (`requests`, `pandas`, `sqlite3`, `re`) · SQLite · SQL · Jupyter Notebook · Power BI  Matplotlib
 
 ## Project structure
 
@@ -48,7 +54,8 @@ data-analyst-jobs-india-analysis/
 │   └── jobs.db                  # cleaned SQLite database, table Data_Jobs
 ├── notebooks/
 │   ├── 01_fetch_data.ipynb      # API calls, pagination, saving raw JSON
-│   └── 02_clean_parse.ipynb     # merge, dedupe, filter, clean, SQLite, SQL analysis
+│   ├── 02_clean_parse.ipynb     # merge, dedupe, filter, clean, SQLite, SQL analysis
+|   └── 03_charts.ipynb          # charts for role_mix and Top Companies
 ├── requirements.txt
 ├── .gitignore
 └── README.md

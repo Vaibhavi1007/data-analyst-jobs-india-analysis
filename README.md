@@ -14,12 +14,15 @@ The data is real and messy on purpose. Cleaning it was a large part of the work.
 - **The search returned mostly loosely related jobs.** Of 205 postings found by searching "data analyst" in India, only 56 (27%) match a data role by title: 15 Data Analyst, 27 Data Engineer, 14 Data Scientist. The other 149 are other jobs that happened to match the search words.
 - **A few companies dominate.** Mastercard has 83 postings (40.5%). The top 7 companies together have 138 (67.3%), so any "market" conclusion needs to be read with Mastercard in mind.
 - **Top hiring companies:** Mastercard (83), DBS Bank (15), Gramian Consulting (11), Weekday (10), MUFG Bank (8), MoneyLion (6), Fresh Prints (5).
+- **Very few postings say entry level.** Judging by the job title, only 4 of 205 postings (2%) are entry level, 93 (45%) are Senior or Lead / Manager, and 108 (53%) do not state a level. "Not stated" does not mean mid-level: some of those could be junior roles whose titles don't say so. Levels come from title keywords, and I checked the Entry and Lead / Manager groups by hand and fixed false matches such as "Data Entry", "Internal Audit" and "Lead Generation".
 
 ## Charts
 
 ![Role mix](images/role_mix.png)
 
 ![Top hiring companies](images/top_companies.png)
+
+![Seniority levels](images/seniority.png)
 
 ## Data problems found and how they were handled
 

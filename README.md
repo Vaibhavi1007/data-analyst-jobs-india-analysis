@@ -6,8 +6,7 @@ The data is real and messy on purpose. Cleaning it was a large part of the work.
 
 ## Status
 
-- Done: data collection, cleaning, SQLite database, SQL analysis
-- Next: charts (matplotlib) and a Power BI dashboard
+- Done: data collection, cleaning, SQLite database, SQL analysis, charts, dashboard
 
 ## Key findings
 
@@ -15,6 +14,8 @@ The data is real and messy on purpose. Cleaning it was a large part of the work.
 - **A few companies dominate.** Mastercard has 83 postings (40.5%). The top 7 companies together have 138 (67.3%), so any "market" conclusion needs to be read with Mastercard in mind.
 - **Top hiring companies:** Mastercard (83), DBS Bank (15), Gramian Consulting (11), Weekday (10), MUFG Bank (8), MoneyLion (6), Fresh Prints (5).
 - **Very few postings say entry level.** Judging by the job title, only 4 of 205 postings (2%) are entry level, 93 (45%) are Senior or Lead / Manager, and 108 (53%) do not state a level. "Not stated" does not mean mid-level: some of those could be junior roles whose titles don't say so. Levels come from title keywords, and I checked the Entry and Lead / Manager groups by hand and fixed false matches such as "Data Entry", "Internal Audit" and "Lead Generation".
+- **Mastercard shapes the picture.** Without Mastercard, data roles fall from 27% of postings (56 of 205) to 20% (25 of 122), because 37% of Mastercard's own postings are data roles (31 of 83).
+- **All 4 entry-level postings are Mastercard's.** Among the other 122 postings, none says entry level in its title.
 
 ## Charts
 
@@ -23,6 +24,12 @@ The data is real and messy on purpose. Cleaning it was a large part of the work.
 ![Top hiring companies](images/top_companies.png)
 
 ![Seniority levels](images/seniority.png)
+
+## Dashboard
+
+![Power BI dashboard](images/dashboard.png)
+
+The Power BI file is in `dashboard/data-analyst-jobs.pbix`. The company filter lets you remove Mastercard and see how the other numbers change.
 
 ## Data problems found and how they were handled
 
@@ -78,10 +85,4 @@ data-analyst-jobs-india-analysis/
 - The data is a snapshot from one source (postings updated 1 July to 27 August 2026) and does not cover the whole job market. It describes what was listed then, not who is hiring today.
 - Mastercard makes up 40.5% of the data.
 - The API returned nothing for most individual city searches, so there is no city-level analysis.
-
-## Next steps
-
-- Charts: top companies, role mix, with and without Mastercard
-- Seniority column (Intern, Junior, Senior, Lead) using CASE WHEN
-- Power BI dashboard on the cleaned data
-- Look for a source with full job descriptions to analyse required skills
+- Only 5 of 205 postings include a salary (in US dollars), so there is no salary analysis.
